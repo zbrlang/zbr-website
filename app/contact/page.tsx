@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
-    images: [{ url: "/images/zbr.png" }],
+    images: [{ url: "/images/zbr-winter.png" }],
   },
   twitter: {
     card: "summary",

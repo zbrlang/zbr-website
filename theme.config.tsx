@@ -39,7 +39,7 @@ const config: DocsThemeConfig = {
         property="og:description"
         content="Official documentation for ZBR, a high-performance Discord scripting language built with Rust."
       />
-      <meta property="og:image" content="/images/zbr.png" />
+      <meta property="og:image" content="/images/zbr-winter.png" />
       <meta property="og:url" content="https://zbrlang.tech/docs" />
       <meta property="og:site_name" content="ZBRLang" />
       <meta property="og:type" content="website" />
@@ -48,7 +48,7 @@ const config: DocsThemeConfig = {
       <link
         rel="icon"
         type="image/png"
-        href="https://zbrlang.tech/images/zbr.png"
+        href="https://zbrlang.tech/images/zbr-winter.png"
       />
     </>
   ),

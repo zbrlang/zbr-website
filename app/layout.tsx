@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     "The scripting language for Discord bots powered by a high-performance Rust runtime engine. You write commands as plain .zbr files using ZBR functions, no boilerplate, no event handlers, no framework knowledge required.",
   authors: [{ name: "ZBRLang", url: "https://zbrlang.tech" }],
   icons: {
-    icon: "/images/zbr.png",
-    shortcut: "/images/zbr.png",
-    apple: "/images/zbr.png",
+    icon: "/images/zbr-winter.png",
+    shortcut: "/images/zbr-winter.png",
+    apple: "/images/zbr-winter.png",
   },
   openGraph: {
     title: "ZBR",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
-    images: [{ url: "/images/zbr.png" }],
+    images: [{ url: "/images/zbr-winter.png" }],
   },
   twitter: {
     card: "summary",
