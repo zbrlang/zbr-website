@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZallMembersCount": "ZallMembersCount",
   "ZbotCommands": "ZbotCommands",
   "ZbotID": "ZbotID",
@@ -17,6 +17,4 @@ const meta = {
   "ZslashID": "ZslashID",
   "ZtotalShards": "ZtotalShards",
   "Zuptime": "Zuptime"
-};
-
-export default meta;
+}
