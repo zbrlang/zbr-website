@@ -2,7 +2,7 @@ import { Metadata, Viewport } from "next";
 import TosContent from "./TosContent";
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: "#000000",
 };
 
 export const metadata: Metadata = {
