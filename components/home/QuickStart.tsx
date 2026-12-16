@@ -5,7 +5,7 @@ import { useRef, useState } from "react";
 import { Flip } from "./Fx";
 
 const STEPS = [
-  { title: "Install the CLI", command: "npm i -g @zbrlang/zbr", output: ["added 1 package in 0.8s", "zbr version", "zbr v1.8.6"],
+  { title: "Install the CLI", command: "npm i -g @zbrlang/zbr", output: ["added 1 package in 0.8s", "zbr version", "zbr v1.9.0"],
     description: "Install ZBR CLI, directly from npm." },
   { title: "Initialize Project", command: "zbr init", output: ["Creating commands/ folder...", "Creating zbr.json config...", "Creating .env template...", "Done! Ready to write commands."],
     description: "Set up your workspace instantly. No framework knowledge or boilerplate handlers required. Just logic." },
