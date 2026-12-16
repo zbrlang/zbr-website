@@ -1,4 +1,4 @@
-const meta = {
+{
   "onAuditLogEntry": "onAuditLogEntry",
   "onAutomodAction": "onAutomodAction",
   "onAutomodRuleCreate": "onAutomodRuleCreate",
@@ -34,6 +34,4 @@ const meta = {
   "onThreadDelete": "onThreadDelete",
   "onThreadUpdate": "onThreadUpdate",
   "onVoiceStateUpdate": "onVoiceStateUpdate"
-};
-
-export default meta;
+}
