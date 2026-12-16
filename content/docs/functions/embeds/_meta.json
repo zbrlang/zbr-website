@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZaddField": "ZaddField",
   "Zauthor": "Zauthor",
   "ZauthorIcon": "ZauthorIcon",
@@ -14,6 +14,4 @@ const meta = {
   "Ztimestamp": "Ztimestamp",
   "Ztitle": "Ztitle",
   "ZtitleURL": "ZtitleURL"
-};
-
-export default meta;
+}
