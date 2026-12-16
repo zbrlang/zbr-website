@@ -1,4 +1,4 @@
-const meta = {
+{
   "math": "Math",
   "components": "Components",
   "reactions": "Reactions",
@@ -45,6 +45,4 @@ const meta = {
   "actions": "Actions",
   "soundboard": "Soundboard",
   "stage": "Stage"
-};
-
-export default meta;
+}
