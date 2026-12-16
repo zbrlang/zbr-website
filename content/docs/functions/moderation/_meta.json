@@ -1,4 +1,4 @@
-const meta = {
+{
   "Zban": "Zban",
   "ZcapsDetect": "ZcapsDetect",
   "Zclear": "Zclear",
@@ -20,6 +20,4 @@ const meta = {
   "Zundeafen": "Zundeafen",
   "Zunmute": "Zunmute",
   "ZuntimeOut": "ZuntimeOut"
-};
-
-export default meta;
+}
