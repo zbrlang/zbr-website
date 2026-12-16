@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZsoundboardCreate": "ZsoundboardCreate",
   "ZsoundboardDefaultSounds": "ZsoundboardDefaultSounds",
   "ZsoundboardDelete": "ZsoundboardDelete",
@@ -6,6 +6,4 @@ const meta = {
   "ZsoundboardPlay": "ZsoundboardPlay",
   "ZsoundboardSound": "ZsoundboardSound",
   "ZsoundboardSounds": "ZsoundboardSounds"
-};
-
-export default meta;
+}
