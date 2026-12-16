@@ -2,7 +2,7 @@ import { Metadata, Viewport } from "next";
 import ContactContent from "./ContactContent";
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: "#000000",
 };
 
 export const metadata: Metadata = {

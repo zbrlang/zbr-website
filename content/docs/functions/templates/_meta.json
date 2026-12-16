@@ -1,0 +1,7 @@
+{
+  "ZcreateServerTemplate": "ZcreateServerTemplate",
+  "ZdeleteServerTemplate": "ZdeleteServerTemplate",
+  "ZserverTemplates": "ZserverTemplates",
+  "ZsyncServerTemplate": "ZsyncServerTemplate",
+  "ZtemplateName": "ZtemplateName"
+}

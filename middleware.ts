@@ -85,6 +85,15 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect("https://github.com/zbrlang/winget-packages");
   }
 
+  if (
+    isApiSubdomain &&
+    /^\/($|(functions|functions_list|functions_tag_list|triggers|triggers_list|triggers_tag_list|stats)(\/|$))/.test(url.pathname)
+  ) {
+    const target = url.clone();
+    target.pathname = url.pathname === "/" ? "/api" : `/api${url.pathname}`;
+    return NextResponse.rewrite(target);
+  }
+
   return NextResponse.next();
 }
 

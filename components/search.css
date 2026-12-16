@@ -1,0 +1,13 @@
+.search-open { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 7px 12px; border: 1px solid rgb(var(--c-line)); background: rgb(var(--c-bg)); color: rgb(var(--c-fg)); font-size: 13px; }
+.search-open:hover { border-color: rgb(var(--c-fg)); }
+.search-open kbd { font: 11px ui-monospace, monospace; opacity: .6; }
+.search-box { width: min(620px, 100vw - 24px); margin: 12vh auto auto; padding: 0; border: 1px solid rgb(var(--c-fg)); background: rgb(var(--c-bg)); color: rgb(var(--c-fg)); }
+.search-box::backdrop { background: rgba(0, 0, 0, .7); }
+.search-box input { width: 100%; padding: 16px; border: 0; border-bottom: 1px solid rgb(var(--c-line)); background: transparent; color: inherit; font-size: 16px; outline: 0; }
+.search-box ul { max-height: 56vh; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0; list-style: none; }
+.search-box li button { display: grid; grid-template-columns: 1fr auto; width: 100%; gap: 2px 12px; padding: 10px 16px; text-align: left; }
+.search-box li b { font-family: ui-monospace, monospace; font-size: 14px; }
+.search-box li em { font-style: normal; font-size: 11px; opacity: .6; }
+.search-box li span { grid-column: 1 / -1; font-size: 13px; opacity: .7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.search-box li button[aria-selected="true"] { background: rgb(var(--c-fg)); color: rgb(var(--c-bg)); }
+.search-box p { padding: 16px; }
