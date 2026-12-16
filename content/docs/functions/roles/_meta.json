@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZcolorRole": "ZcolorRole",
   "ZcreateRole": "ZcreateRole",
   "ZdeleteRole": "ZdeleteRole",
@@ -24,6 +24,4 @@ const meta = {
   "ZserverRoles": "ZserverRoles",
   "ZsetUserRoles": "ZsetUserRoles",
   "ZuserRoles": "ZuserRoles"
-};
-
-export default meta;
+}
