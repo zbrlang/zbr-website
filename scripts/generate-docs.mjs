@@ -4,7 +4,7 @@ import path from "path";
 const FUNCTIONS_PATH = "./context/functions.json";
 const TRIGGERS_PATH = "./context/triggers.json";
 const CATEGORY_FILE_PATH = "./context/categories.txt";
-const PAGES_DOCS_PATH = "./pages/docs";
+const DOCS_PATH = "./content/docs";
 
 async function generateDocs() {
   const functions = JSON.parse(fs.readFileSync(FUNCTIONS_PATH, "utf8"));
@@ -20,7 +20,7 @@ async function generateDocs() {
   });
 
   // Clean and prepare functions directory
-  const functionsDir = path.join(PAGES_DOCS_PATH, "functions");
+  const functionsDir = path.join(DOCS_PATH, "functions");
   if (fs.existsSync(functionsDir)) fs.rmSync(functionsDir, { recursive: true });
   fs.mkdirSync(functionsDir, { recursive: true });
 
@@ -86,25 +86,25 @@ ${fn.example}
 }
 `;
 
-    fs.writeFileSync(path.join(categoryDir, `${fn.name}.mdx`), content);
+    fs.writeFileSync(path.join(categoryDir, `${fn.name}.md`), content);
   });
 
   // Create functions meta
   fs.writeFileSync(
-    path.join(functionsDir, "_meta.tsx"),
-    `const meta = ${JSON.stringify(categories, null, 2)};\n\nexport default meta;`,
+    path.join(functionsDir, "_meta.json"),
+    JSON.stringify(categories, null, 2),
   );
 
   // Create meta files for each category
   Object.entries(categoryMetas).forEach(([dirName, meta]) => {
     fs.writeFileSync(
-      path.join(functionsDir, dirName, "_meta.tsx"),
-      `const meta = ${JSON.stringify(meta, null, 2)};\n\nexport default meta;`,
+      path.join(functionsDir, dirName, "_meta.json"),
+      JSON.stringify(meta, null, 2),
     );
   });
 
   // Generate triggers
-  const triggersDir = path.join(PAGES_DOCS_PATH, "triggers");
+  const triggersDir = path.join(DOCS_PATH, "triggers");
   if (fs.existsSync(triggersDir)) fs.rmSync(triggersDir, { recursive: true });
 
   const eventsDir = path.join(triggersDir, "events");
@@ -139,7 +139,7 @@ ${Object.entries(trigger.context)
     : ""
 }
 `;
-      fs.writeFileSync(path.join(eventsDir, `${trigger.name}.mdx`), content);
+      fs.writeFileSync(path.join(eventsDir, `${trigger.name}.md`), content);
     });
 
   const interactionContent = `# onInteraction
@@ -163,25 +163,22 @@ Triggered on any component interaction.
 | guild_id | Guild ID |
 `;
   fs.writeFileSync(
-    path.join(interactionDir, "onInteraction.mdx"),
+    path.join(interactionDir, "onInteraction.md"),
     interactionContent,
   );
 
   // Create triggers meta
   fs.writeFileSync(
-    path.join(eventsDir, "_meta.tsx"),
-    `const meta = ${JSON.stringify(eventsMeta, null, 2)};\n\nexport default meta;`,
+    path.join(eventsDir, "_meta.json"),
+    JSON.stringify(eventsMeta, null, 2),
   );
   fs.writeFileSync(
-    path.join(interactionDir, "_meta.tsx"),
-    `const meta = { "onInteraction": "onInteraction" };\n\nexport default meta;`,
+    path.join(interactionDir, "_meta.json"),
+    JSON.stringify({ onInteraction: "onInteraction" }, null, 2),
   );
   fs.writeFileSync(
-    path.join(triggersDir, "_meta.tsx"),
-    `const meta = {
-  "events": "Events",
-  "interactions": "Interactions"
-};\n\nexport default meta;`,
+    path.join(triggersDir, "_meta.json"),
+    JSON.stringify({ events: "Events", interactions: "Interactions" }, null, 2),
   );
 
   // Generate Search Index for Command Palette
