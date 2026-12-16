@@ -1,4 +1,4 @@
-const meta = {
+{
   "Zbase64Decode": "Zbase64Decode",
   "Zbase64Encode": "Zbase64Encode",
   "ZbulkBan": "ZbulkBan",
@@ -20,6 +20,4 @@ const meta = {
   "ZsnowflakeTimestamp": "ZsnowflakeTimestamp",
   "Zuuid": "Zuuid",
   "Zvalidate": "Zvalidate"
-};
-
-export default meta;
+}
