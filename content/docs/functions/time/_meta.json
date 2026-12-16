@@ -1,4 +1,4 @@
-const meta = {
+{
   "Zdate": "Zdate",
   "Zday": "Zday",
   "ZfromTimestamp": "ZfromTimestamp",
@@ -12,6 +12,4 @@ const meta = {
   "ZtimeDiff": "ZtimeDiff",
   "ZtimeFormat": "ZtimeFormat",
   "Zyear": "Zyear"
-};
-
-export default meta;
+}
