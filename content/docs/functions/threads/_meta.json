@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZeditThread": "ZeditThread",
   "ZstartThread": "ZstartThread",
   "ZthreadAddMember": "ZthreadAddMember",
@@ -13,6 +13,4 @@ const meta = {
   "ZthreadRemoveMember": "ZthreadRemoveMember",
   "ZthreadUnarchive": "ZthreadUnarchive",
   "ZthreadUserCount": "ZthreadUserCount"
-};
-
-export default meta;
+}
