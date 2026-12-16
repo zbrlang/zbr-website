@@ -1,4 +1,4 @@
-const meta = {
+{
   "Zabbreviate": "Zabbreviate",
   "Zabs": "Zabs",
   "ZbaseConvert": "ZbaseConvert",
@@ -30,6 +30,4 @@ const meta = {
   "Zsub": "Zsub",
   "Zsum": "Zsum",
   "Ztruncate": "Ztruncate"
-};
-
-export default meta;
+}
