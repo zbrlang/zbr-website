@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZaddEmoji": "ZaddEmoji",
   "ZappEmojiCreate": "ZappEmojiCreate",
   "ZappEmojiDelete": "ZappEmojiDelete",
@@ -9,6 +9,4 @@ const meta = {
   "ZemoteCount": "ZemoteCount",
   "ZisEmojiAnimated": "ZisEmojiAnimated",
   "ZremoveEmoji": "ZremoveEmoji"
-};
-
-export default meta;
+}
