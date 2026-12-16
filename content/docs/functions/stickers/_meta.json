@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZdeleteSticker": "ZdeleteSticker",
   "ZserverStickers": "ZserverStickers",
   "ZstickerCount": "ZstickerCount",
@@ -9,6 +9,4 @@ const meta = {
   "ZstickerExists": "ZstickerExists",
   "ZstickerID": "ZstickerID",
   "ZstickerName": "ZstickerName"
-};
-
-export default meta;
+}
