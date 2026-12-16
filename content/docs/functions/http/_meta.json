@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZhttpAddHeader": "ZhttpAddHeader",
   "ZhttpDelete": "ZhttpDelete",
   "ZhttpGet": "ZhttpGet",
@@ -11,6 +11,4 @@ const meta = {
   "ZhttpRemoveHeader": "ZhttpRemoveHeader",
   "ZhttpResult": "ZhttpResult",
   "ZhttpStatus": "ZhttpStatus"
-};
-
-export default meta;
+}
