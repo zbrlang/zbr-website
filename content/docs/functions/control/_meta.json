@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZargsCheck": "ZargsCheck",
   "ZcheckCondition": "ZcheckCondition",
   "Zif": "Zif",
@@ -11,6 +11,4 @@ const meta = {
   "ZisValidHex": "ZisValidHex",
   "Znot": "Znot",
   "ZonlyIf": "ZonlyIf"
-};
-
-export default meta;
+}
