@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZdeleteMessage": "ZdeleteMessage",
   "Zdm": "Zdm",
   "ZeditMessage": "ZeditMessage",
@@ -21,6 +21,4 @@ const meta = {
   "ZsuppressEmbeds": "ZsuppressEmbeds",
   "ZunpinMessage": "ZunpinMessage",
   "ZuseChannel": "ZuseChannel"
-};
-
-export default meta;
+}
