@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZcreateForumTag": "ZcreateForumTag",
   "ZcreatePost": "ZcreatePost",
   "ZdeleteForumTag": "ZdeleteForumTag",
@@ -13,6 +13,4 @@ const meta = {
   "ZforumTags": "ZforumTags",
   "ZpostTags": "ZpostTags",
   "ZsetPostTags": "ZsetPostTags"
-};
-
-export default meta;
+}
