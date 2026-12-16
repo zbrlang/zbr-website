@@ -1,43 +1,13 @@
-"use client";
-
-import Footer from "@/components/Footer";
-import { FileText } from "lucide-react";
-import { motion } from "framer-motion";
+import Legal from "@/components/home/Legal";
 
 export default function TosContent() {
   return (
-    <main className="min-h-screen selection:bg-primary/30 pt-32">
-      <div className="max-w-4xl mx-auto px-6 py-20">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          <div className="flex items-center gap-3 text-primary mb-6">
-            <FileText size={24} />
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em]">
-              ZBR Terms
-            </span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold mb-8 tracking-tighter text-white font-['Hubot-Sans']">
-            Terms of Service
-          </h1>
-          <p className="text-secondary/60 text-lg mb-12">
-            Last updated: May 26, 2026
-          </p>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="prose prose-invert prose-blue max-w-none space-y-12"
-        >
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+    <Legal title="Terms of Service" word="TERMS" updated="May 26, 2026">
+          <section data-rise>
+            <h2>
               1. Description of Service
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               ZBR is a scripting engine and Discord bot framework that allows
               users to create custom automation and functionality using a
               specialized scripting language. The service includes the bot, its
@@ -45,15 +15,15 @@ export default function TosContent() {
             </p>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               2. Bot Permissions and Usage
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               By inviting ZBR to your server, you acknowledge and grant the bot
               permissions to:
             </p>
-            <ul className="list-disc list-inside text-secondary/60 space-y-2 mt-2">
+            <ul>
               <li>
                 <strong>Read and Send Messages</strong>: Necessary for trigger
                 detection and response.
@@ -105,14 +75,14 @@ export default function TosContent() {
             </ul>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               3. User Conduct
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               You agree not to use ZBR for:
             </p>
-            <ul className="list-disc list-inside text-secondary/60 space-y-2 mt-2">
+            <ul>
               <li>
                 Any illegal activities or to violate any local, state, or
                 international laws.
@@ -137,16 +107,16 @@ export default function TosContent() {
             </ul>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               4. Scripting Responsibilities
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               As ZBR is a scripting engine, the functionality of the bot is
               determined by the scripts provided by the user/admin. We are not
               responsible for:
             </p>
-            <ul className="list-disc list-inside text-secondary/60 space-y-2 mt-2">
+            <ul>
               <li>
                 The content or consequences of scripts executed by the engine.
               </li>
@@ -166,11 +136,11 @@ export default function TosContent() {
             </ul>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               5. External Communications
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               ZBR scripts have the capability to make external HTTP requests
               (ZhttpGet, ZhttpPost, etc.). The engine includes built-in SSRF
               protection that blocks requests to private, reserved, or
@@ -180,11 +150,11 @@ export default function TosContent() {
             </p>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               6. Limitation of Liability
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               ZBR is provided &quot;as is&quot; and &quot;as available&quot;
               without any warranties. In no event shall the developers be liable
               for any damages arising out of the use or inability to use the
@@ -192,29 +162,26 @@ export default function TosContent() {
             </p>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               7. Termination
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               We reserve the right to terminate access to the service for any
               user or server that violates these terms or Discord&apos;s
               policies.
             </p>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-bold text-white mb-4">
+          <section data-rise>
+            <h2>
               8. Changes to Terms
             </h2>
-            <p className="text-secondary/60 leading-relaxed">
+            <p>
               We may update these terms from time to time. Continued use of the
               service after changes constitutes acceptance of the new terms.
             </p>
           </section>
-        </motion.div>
-      </div>
-      <Footer />
-    </main>
+    </Legal>
   );
 }
