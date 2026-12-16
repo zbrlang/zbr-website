@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZisInVoice": "ZisInVoice",
   "ZuserSelfDeafened": "ZuserSelfDeafened",
   "ZuserSelfMuted": "ZuserSelfMuted",
@@ -20,6 +20,4 @@ const meta = {
   "ZvoiceRequestToSpeak": "ZvoiceRequestToSpeak",
   "ZvoiceStatus": "ZvoiceStatus",
   "ZvoiceSuppress": "ZvoiceSuppress"
-};
-
-export default meta;
+}
