@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZauditCount": "ZauditCount",
   "ZauditEntries": "ZauditEntries",
   "ZauditEntryAction": "ZauditEntryAction",
@@ -8,6 +8,4 @@ const meta = {
   "ZauditEntryTarget": "ZauditEntryTarget",
   "ZauditEntryUser": "ZauditEntryUser",
   "ZauditLatest": "ZauditLatest"
-};
-
-export default meta;
+}
