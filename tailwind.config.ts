@@ -2,25 +2,23 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,md,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,md,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,md,mdx}",
-    "./docs/**/*.{js,ts,jsx,tsx,md,mdx}",
   ],
   theme: {
     extend: {
       colors: {
-        background: "#05060f",
-        foreground: "#ffffff",
-        primary: "#c2ccff",
-        secondary: "#d8ecf8",
-        tertiary: "#d1e4fa",
-        neutral: "#05060f",
-        surface: "#0b1020",
-        border: "#374151",
+        background: "rgb(var(--c-bg) / <alpha-value>)",
+        foreground: "rgb(var(--c-fg) / <alpha-value>)",
+        primary: "rgb(var(--c-fg) / <alpha-value>)",
+        secondary: "rgb(var(--c-fg) / <alpha-value>)",
+        tertiary: "rgb(var(--c-fg) / <alpha-value>)",
+        neutral: "rgb(var(--c-bg) / <alpha-value>)",
+        surface: "rgb(var(--c-bg) / <alpha-value>)",
+        border: "rgb(var(--c-line) / <alpha-value>)",
         accent: {
-          DEFAULT: "#c2ccff",
-          foreground: "#05060f",
+          DEFAULT: "rgb(var(--c-fg) / <alpha-value>)",
+          foreground: "rgb(var(--c-bg) / <alpha-value>)",
         },
       },
       fontFamily: {
