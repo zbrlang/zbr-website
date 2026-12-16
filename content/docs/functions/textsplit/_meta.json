@@ -1,4 +1,4 @@
-const meta = {
+{
   "ZeditSplitText": "ZeditSplitText",
   "ZgetTextSplitIndex": "ZgetTextSplitIndex",
   "ZgetTextSplitLength": "ZgetTextSplitLength",
@@ -8,6 +8,4 @@ const meta = {
   "ZremoveSplitTextElement": "ZremoveSplitTextElement",
   "ZsplitText": "ZsplitText",
   "ZtextSplit": "ZtextSplit"
-};
-
-export default meta;
+}
