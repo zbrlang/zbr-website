@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const COLS: [string, [string, string][]][] = [
   ["Product", [["Documentation", "/docs"], ["API", "/api"], ["Support Bot", "/support-bot"], ["GitHub", "https://github.com/zbrlang"]]],
-  ["Ecosystem", [["Extensions", "/extensions"], ["Webapp", "https://app.zbrlang.tech"], ["Releases", "https://github.com/zbrlang/zbr/releases"], ["CLI", "https://www.npmjs.com/package/@zbrlang/zbr"]]],
+  ["Ecosystem", [["Extensions", "/extensions"], ["Webapp", "https://app.zbrlang.org"], ["Releases", "https://github.com/zbrlang/zbr/releases"], ["CLI", "https://www.npmjs.com/package/@zbrlang/zbr"]]],
   ["Legal", [["Privacy Policy", "/privacy"], ["Terms of Service", "/terms"], ["Support", "/contact"]]],
 ];
 
