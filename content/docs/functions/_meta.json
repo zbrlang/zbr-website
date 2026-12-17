@@ -1,5 +1,6 @@
 {
   "math": "Math",
+  "componentsv2": "ComponentsV2",
   "components": "Components",
   "reactions": "Reactions",
   "emojis": "Emojis",
@@ -43,6 +44,7 @@
   "onboarding": "Onboarding",
   "polls": "Polls",
   "actions": "Actions",
+  "schedule": "Schedule",
   "soundboard": "Soundboard",
   "stage": "Stage"
 }
