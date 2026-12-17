@@ -80,7 +80,7 @@ export default function Nav({ home = false }: { home?: boolean }) {
           ))
         ) : (
           <>
-            <a href="https://app.zbrlang.tech">Webapp</a>
+            <a href="https://app.zbrlang.org">Webapp</a>
             <Link href="/extensions">Extensions</Link>
             <a href="https://github.com/zbrlang">GitHub</a>
             <Link href="/docs" className="cta">Get started</Link>
