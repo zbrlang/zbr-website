@@ -73,7 +73,7 @@ export default function Frame({ tree, children }: { tree: Node[]; children: Reac
         <Link href="/docs" className="label">Docs</Link>
         <Search />
         <Link href="/" className="wide">Home</Link>
-        <a href="https://app.zbrlang.tech" className="wide">Webapp</a>
+        <a href="https://app.zbrlang.org" className="wide">Webapp</a>
         <a href="https://github.com/zbrlang/zbr" className="wide">GitHub</a>
         <button onClick={flip} aria-label="Switch between light and dark">◐</button>
         <button className="burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>{menu ? "✕" : "☰"}</button>
@@ -83,7 +83,7 @@ export default function Frame({ tree, children }: { tree: Node[]; children: Reac
           {tree.map((n) => <Item key={n.title} node={n} path={path} />)}
           <div className="extra">
             <Link href="/">Home</Link>
-            <a href="https://app.zbrlang.tech">Webapp</a>
+            <a href="https://app.zbrlang.org">Webapp</a>
             <a href="https://github.com/zbrlang/zbr">GitHub</a>
           </div>
         </nav>
