@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "ZBR Support",
     description:
       "Get support for the ZBR framework. Contact us via email, Discord, or GitHub.",
-    url: "https://zbrlang.tech/contact",
+    url: "https://zbrlang.org/contact",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
