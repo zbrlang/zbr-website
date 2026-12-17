@@ -1,11 +1,11 @@
 # ZpollExpiration
 
-Gets or sets the poll's end timestamp.
+Returns the end timestamp of a poll message, or nothing if it has none.
 
 ## Syntax
 
 ```zbr
-ZpollExpiration{pollID;endTime?}
+ZpollExpiration{pollID;channelID?}
 ```
 
 
@@ -14,13 +14,13 @@ ZpollExpiration{pollID;endTime?}
 | Name | Type | Required | Default |
 | :--- | :--- | :--- | :--- |
 | pollID | snowflake | Yes | - |
-| endTime | integer | No | - |
+| channelID | snowflake | No | current channel |
 
 
 
 ## Example
 
 ```zbr
-ZpollExpiration{1234567890123456789;1721234567}
+ZpollExpiration{1234567890123456789}
 ```
 
