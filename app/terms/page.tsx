@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "ZBR Terms of Service",
     description:
       "Terms of Service for the ZBR framework, outlining the rules and regulations for using the platform.",
-    url: "https://zbrlang.tech/terms",
+    url: "https://zbrlang.org/terms",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
