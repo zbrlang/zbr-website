@@ -4,7 +4,7 @@ Welcome to the ZBR Webapp! This guide helps you get started with visual bot deve
 
 ## Development Workflow
 
-1. **Access the Webapp:** Visit [https://app.zbrlang.tech](https://app.zbrlang.tech).
+1. **Access the Webapp:** Visit [https://app.zbrlang.org](https://app.zbrlang.org).
 2. **Create or Import:**
    - Create a new project from scratch.
    - Import an existing ZBR project folder.
