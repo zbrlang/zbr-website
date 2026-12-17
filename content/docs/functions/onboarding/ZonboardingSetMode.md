@@ -1,6 +1,6 @@
 # ZonboardingSetMode
 
-Sets the onboarding mode for the guild.
+Sets the onboarding mode of the server. Use default or advanced.
 
 ## Syntax
 
@@ -20,6 +20,6 @@ ZonboardingSetMode{mode}
 ## Example
 
 ```zbr
-ZonboardingSetMode{1}
+ZonboardingSetMode{advanced}
 ```
 
