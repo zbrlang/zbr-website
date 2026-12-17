@@ -4,7 +4,7 @@ Use the ZBR Web API to retrieve live function and trigger metadata for editor in
 
 ## Base URL
 
-Base URL: `https://api.zbrlang.tech/`
+Base URL: `https://api.zbrlang.org/`
 
 ## Endpoints
 
