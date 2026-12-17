@@ -1,11 +1,11 @@
 # ZpollAnswerDetails
 
-Returns JSON with answer text, emoji, and vote count for a specific answer in a poll.
+Returns JSON with the text, emoji and vote count of one answer in a poll.
 
 ## Syntax
 
 ```zbr
-ZpollAnswerDetails{pollID;answerID}
+ZpollAnswerDetails{pollID;answerID;channelID?}
 ```
 
 
@@ -14,7 +14,8 @@ ZpollAnswerDetails{pollID;answerID}
 | Name | Type | Required | Default |
 | :--- | :--- | :--- | :--- |
 | pollID | snowflake | Yes | - |
-| answerID | snowflake | Yes | - |
+| answerID | integer | Yes | - |
+| channelID | snowflake | No | current channel |
 
 
 
