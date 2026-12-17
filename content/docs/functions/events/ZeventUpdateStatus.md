@@ -1,6 +1,6 @@
 # ZeventUpdateStatus
 
-Updates the status of a scheduled event.
+Starts, ends or cancels a scheduled event. Status is active, completed or canceled.
 
 ## Syntax
 
@@ -21,6 +21,6 @@ ZeventUpdateStatus{eventID;status}
 ## Example
 
 ```zbr
-ZeventUpdateStatus{1234567890123456789;2}
+ZeventUpdateStatus{1234567890123456789;active}
 ```
 
