@@ -62,7 +62,7 @@ export default function QuickStart() {
             <div>
               <h3>Visual Webapp Editor</h3>
               <p>Build commands and manage variables visually in the browser. Use the Run button for rapid cloud testing, or export as ZIP to host yourself for 24/7 production.</p>
-              <a className="btn solid" href="https://app.zbrlang.tech">Open Webapp</a>
+              <a className="btn solid" href="https://app.zbrlang.org">Open Webapp</a>
             </div>
           </article>
         )}
