@@ -1,6 +1,6 @@
 # ZeventInvite
 
-Returns a shareable invite URL for the scheduled event.
+Returns a link to the scheduled event that members can share.
 
 ## Syntax
 
