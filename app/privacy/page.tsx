@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "ZBR Privacy Policy",
     description:
       "Privacy Policy for the ZBR framework, detailing data collection and storage practices.",
-    url: "https://zbrlang.tech/privacy",
+    url: "https://zbrlang.org/privacy",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
