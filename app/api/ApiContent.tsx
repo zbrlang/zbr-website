@@ -144,7 +144,7 @@ export default function ApiContent() {
     <Shell
       title="The Public API" word="API" lead="Public access to ZBR function and trigger definitions used across the documentation, CLI, and developer tooling.">
       <section className="section">
-        <p className="base">Base URL <code>https://api.zbrlang.tech/</code></p>
+        <p className="base">Base URL <code>https://api.zbrlang.org/</code></p>
         {endpoints.map((endpoint, i) => (
           <EndpointCard key={endpoint.path} endpoint={endpoint} index={i} />
         ))}
