@@ -19,13 +19,13 @@ This repository provides the central platform for ZBR, offering the main landing
 
 ## Links
 
-- [Website](https://zbrlang.tech)
-- [Documentation](https://zbrlang.tech/docs)
-- [API](https://api.zbrlang.tech/)
-- [Extensions](https://zbrlang.tech/extensions)
-- [Support](https://zbrlang.tech/contact)
-- [Terms](https://zbrlang.tech/terms)
-- [Privacy](https://zbrlang.tech/privacy)
+- [Website](https://zbrlang.org)
+- [Documentation](https://zbrlang.org/docs)
+- [API](https://api.zbrlang.org/)
+- [Extensions](https://zbrlang.org/extensions)
+- [Support](https://zbrlang.org/contact)
+- [Terms](https://zbrlang.org/terms)
+- [Privacy](https://zbrlang.org/privacy)
 
 ## License
 
