@@ -1,7 +1,7 @@
 import Shell from "@/components/home/Shell";
 
 const WAYS = [
-  { name: "Email Support", text: "Direct support for technical issues and inquiries.", action: "contact@zbrlang.tech", href: "mailto:contact@zbrlang.tech" },
+  { name: "Email Support", text: "Direct support for technical issues and inquiries.", action: "contact@zbrlang.org", href: "mailto:contact@zbrlang.org" },
   { name: "Community Discord", text: "Join our community to get help from other developers.", action: "Join Discord", href: "#" },
   { name: "GitHub Issues", text: "Found a bug? Report it on our GitHub repository.", action: "Open Issue", href: "https://github.com/zbrlang/zbr/issues" },
   { name: "Twitter / X", text: "Follow us for the latest updates and announcements.", action: "@zbrlang", href: "#" },
