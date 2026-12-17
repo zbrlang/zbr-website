@@ -1,6 +1,6 @@
 # ZmessageSnapshot
 
-Accesses snapshot data inside a forwarded message. Fields: content, author, attachments, embeds.
+Reads the first snapshot of a forwarded message. Fields: content, timestamp, attachments, embeds.
 
 ## Syntax
 
