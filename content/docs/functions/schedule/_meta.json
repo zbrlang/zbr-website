@@ -1,0 +1,13 @@
+{
+  "ZscheduleCancel": "ZscheduleCancel",
+  "ZscheduleCron": "ZscheduleCron",
+  "ZscheduleData": "ZscheduleData",
+  "ZscheduleEvery": "ZscheduleEvery",
+  "ZscheduleExists": "ZscheduleExists",
+  "ZscheduleList": "ZscheduleList",
+  "ZscheduleName": "ZscheduleName",
+  "ZscheduleNext": "ZscheduleNext",
+  "ZscheduleOnce": "ZscheduleOnce",
+  "ZschedulePause": "ZschedulePause",
+  "ZscheduleResume": "ZscheduleResume"
+}
