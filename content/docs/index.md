@@ -23,7 +23,7 @@ Commands are plain text files. Each file has a header section (lines starting wi
 ## Quick Start
 
 ### Option 1: Webapp Editor (Recommended)
-1. Head over to the [ZBR Webapp](https://app.zbrlang.tech).
+1. Head over to the [ZBR Webapp](https://app.zbrlang.org).
 2. Create or import your bot project.
 3. Build your commands, manage variables, and tweak settings visually.
 4. Press **Run** to launch your bot instantly in the cloud for rapid prototyping and interactive testing.
