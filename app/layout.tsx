@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   description:
     "The scripting language for Discord bots powered by a high-performance Rust runtime engine. You write commands as plain .zbr files using ZBR functions, no boilerplate, no event handlers, no framework knowledge required.",
-  authors: [{ name: "ZBRLang", url: "https://zbrlang.tech" }],
+  authors: [{ name: "ZBRLang", url: "https://zbrlang.org" }],
   icons: {
     icon: "/images/zbr-winter.png",
     shortcut: "/images/zbr-winter.png",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: "ZBR",
     description:
       "The scripting language for Discord bots powered by a high-performance Rust runtime engine. You write commands as plain .zbr files using ZBR functions, no boilerplate, no event handlers, no framework knowledge required.",
-    url: "https://zbr-website.tech",
+    url: "https://zbrlang.org",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
