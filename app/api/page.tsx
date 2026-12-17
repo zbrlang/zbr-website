@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "ZBR API",
     description:
       "Public access to ZBR function and trigger definitions used across the documentation, CLI, and developer tooling.",
-    url: "https://api.zbrlang.tech",
+    url: "https://api.zbrlang.org",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
