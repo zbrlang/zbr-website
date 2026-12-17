@@ -1,11 +1,11 @@
 # Ztype
 
-Executes the Ztype function.
+Returns the kind of a value: number, boolean, json, string or empty.
 
 ## Syntax
 
 ```zbr
-Ztype{arg1}
+Ztype{value}
 ```
 
 
@@ -13,13 +13,13 @@ Ztype{arg1}
 
 | Name | Type | Required | Default |
 | :--- | :--- | :--- | :--- |
-| arg1 | string | Yes | - |
+| value | string | No | - |
 
 
 
 ## Example
 
 ```zbr
-Ztype{}
+Ztype{42}
 ```
 
