@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "ZBR Support Bot",
     description:
       "Official Discord support bot for ZBR scripting language.",
-    url: "https://zbrlang.tech/support-bot",
+    url: "https://zbrlang.org/support-bot",
     siteName: "ZBRLang",
     locale: "en_US",
     type: "website",
