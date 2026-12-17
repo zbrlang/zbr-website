@@ -97,7 +97,7 @@ export default function SupportBotContent() {
         <p className="lead">Want to run your own instance of the ZBR Support Bot? The entire source code is available on GitHub as a production-ready example of what you can build.</p>
         <div className="actions">
           <a className="btn solid" href="https://github.com/zbrlang/zbr-bot">View on GitHub</a>
-          <a className="btn" href="https://zbrlang.tech/docs/resources/support-bot">Full Documentation</a>
+          <a className="btn" href="https://zbrlang.org/docs/resources/support-bot">Full Documentation</a>
         </div>
       </section>
     </Shell>
