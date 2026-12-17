@@ -14,7 +14,7 @@ export default function Landing({ functions, triggers }: { functions: number; tr
       <p className="pitchline">The scripting language for discord bots. <br />Write commands as plain text. No boilerplate.</p>
       <div className="actions">
         <a className="btn solid" href="/docs">Get started</a>
-        <a className="btn" href="https://app.zbrlang.tech">Open webapp</a>
+        <a className="btn" href="https://app.zbrlang.org">Open webapp</a>
         <button className="btn install" onClick={copy}>
           <span>$ {COMMAND}</span>
           <b>{copied ? "Copied" : "Copy"}</b>
