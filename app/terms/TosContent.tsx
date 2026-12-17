@@ -2,7 +2,7 @@ import Legal from "@/components/home/Legal";
 
 export default function TosContent() {
   return (
-    <Legal title="Terms of Service" word="TERMS" updated="May 26, 2026">
+    <Legal title="Terms of Service" word="TERMS" updated="December 18, 2026">
           <section data-rise>
             <h2>
               1. Description of Service
@@ -69,8 +69,25 @@ export default function TosContent() {
                 ZpollCreate, ZpollEnd).
               </li>
               <li>
+                <strong>Manage Events</strong>: Creating, editing and ending
+                scheduled events (via ZcreateEvent, ZeditEvent,
+                ZeventUpdateStatus).
+              </li>
+              <li>
+                <strong>Manage Onboarding</strong>: Changing the onboarding
+                mode and whether it is enabled (via ZonboardingSetMode,
+                ZonboardingSetEnabled).
+              </li>
+              <li>
+                <strong>Run Scheduled Tasks</strong>: Running scripts on a
+                timer without a user message, and sending messages to the
+                chosen channel (via ZscheduleCron, ZscheduleEvery,
+                ZscheduleOnce).
+              </li>
+              <li>
                 <strong>Interact with Components</strong>: Handling buttons,
-                select menus, and modals.
+                select menus, and modals, including Components V2 messages
+                (via ZmessageV2, ZsendV2, ZeditV2).
               </li>
             </ul>
           </section>
@@ -133,6 +150,14 @@ export default function TosContent() {
                 The configuration or enforcement of automod rules created
                 through the engine.
               </li>
+              <li>
+                Scheduled tasks that keep running, send messages or change the
+                server while nobody is watching. Cancel schedules you no longer
+                need with ZscheduleCancel.
+              </li>
+              <li>
+                The accuracy or content of text produced by the AI functions.
+              </li>
             </ul>
           </section>
 
@@ -147,6 +172,12 @@ export default function TosContent() {
               known-dangerous IP addresses. You remain responsible for ensuring
               that your requests comply with the terms of the receiving services
               and do not transmit sensitive data insecurely.
+            </p>
+            <p>
+              The AI functions (Zai, ZaiClassify, ZimageAnalyze and related
+              functions) send your input to Google&apos;s Gemini API using an
+              API key you provide. You are responsible for that key, its costs
+              and for following Google&apos;s terms.
             </p>
           </section>
 

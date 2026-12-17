@@ -53,6 +53,7 @@ This release adds Components V2 messages, scheduled tasks and 22 new triggers. I
 - Fixed `ZpollCreate`, `ZcreateEvent` and `ZeditEvent` crashing on very large numbers.
 - Fixed `ZserverSplash` and `ZserverDiscoverySplash` not running. They were registered as `ZguildSplash` and `ZguildDiscoverySplash`.
 - Fixed the `ZautomodRuleUpdate` alias not running.
+- Fixed spam and raid tracking records never being deleted. They are now removed after 24 hours.
 
 ### Database
 

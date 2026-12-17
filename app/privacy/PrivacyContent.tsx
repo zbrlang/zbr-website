@@ -2,7 +2,7 @@ import Legal from "@/components/home/Legal";
 
 export default function PrivacyContent() {
   return (
-    <Legal title="Privacy Policy" word="PRIVACY" updated="May 26, 2026">
+    <Legal title="Privacy Policy" word="PRIVACY" updated="December 18, 2026">
           <section data-rise>
             <h2>
               1. Data We Collect
@@ -29,6 +29,22 @@ export default function PrivacyContent() {
               <li>
                 <strong>Cooldown Information</strong>: Timestamps of command
                 usage to enforce rate limits.
+              </li>
+              <li>
+                <strong>Moderation Tracking</strong>: User IDs and timestamps
+                of recent messages and joins, used to detect spam and raids.
+                They are deleted automatically after 24 hours.
+              </li>
+              <li>
+                <strong>Scheduled Tasks</strong>: The name, channel, timezone,
+                timing and up to 1,000 characters of data of each schedule
+                created with ZscheduleCron, ZscheduleEvery or ZscheduleOnce.
+              </li>
+              <li>
+                <strong>Server Activity</strong>: Events such as typing,
+                presence changes, invites, emojis, scheduled events and
+                subscriptions are processed so scripts can react to them. They
+                are not stored unless a script saves them.
               </li>
               <li>
                 <strong>Interaction Data</strong>: Data submitted through
@@ -79,7 +95,9 @@ export default function PrivacyContent() {
               <li>
                 <strong>Data Retention</strong>: Data in variables is stored
                 until explicitly deleted by a script (e.g., ZresetUserVar) or
-                until the database is cleared.
+                until the database is cleared. Schedules are kept until
+                ZscheduleCancel is used, and one-time schedules are removed
+                after they run.
               </li>
               <li>
                 <strong>SSRF Protection</strong>: HTTP functions include
@@ -118,6 +136,14 @@ export default function PrivacyContent() {
                 (ZstickerCreate, ZsoundboardCreate) will download content from
                 the specified URL and relay it to Discord. The content itself is
                 not stored by the ZBR engine.
+              </li>
+              <li>
+                <strong>AI Functions</strong>: The text or image URLs a script
+                passes to the AI functions (Zai, ZaiCtx, ZaiClassify,
+                ZaiDecide, ZaiExtract, ZimageAnalyze) are sent to Google&apos;s
+                Gemini API using the API key you provide. Google handles that
+                data under its own terms and privacy policy. Do not send
+                personal or sensitive data to these functions.
               </li>
               <li>
                 <strong>No Sale of Data</strong>: We do not sell, trade, or
