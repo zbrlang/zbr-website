@@ -27,18 +27,18 @@ export function middleware(request: NextRequest) {
   const isAurSubdomain = hostname?.startsWith("aur.");
   const isWingetSubdomain = hostname?.startsWith("winget.");
 
-  // 1. Handle WWW Subdomain (www.zbrlang.tech)
+  // 1. Handle WWW Subdomain (www.zbrlang.org)
   if (isWww) {
     url.hostname = hostname!.replace("www.", "");
     return NextResponse.redirect(url);
   }
 
-  // 2. Handle npm Subdomain (npm.zbrlang.tech)
+  // 2. Handle npm Subdomain (npm.zbrlang.org)
   if (isNpmSubdomain) {
     return NextResponse.redirect("https://www.npmjs.com/package/@zbrlang/zbr");
   }
 
-  // 3. Handle packages Subdomain (packages.zbrlang.tech)
+  // 3. Handle packages Subdomain (packages.zbrlang.org)
   if (isPackagesSubdomain) {
     const packageName = url.pathname.replace(/^\//, "");
 
@@ -64,7 +64,7 @@ export function middleware(request: NextRequest) {
     }
   }
 
-  // 4. Handle install Subdomain (install.zbrlang.tech)
+  // 4. Handle install Subdomain (install.zbrlang.org)
   if (isInstallSubdomain) {
     return NextResponse.redirect(
       "https://raw.githubusercontent.com/zbrlang/zbr/main/scripts/install.sh",
